@@ -96,6 +96,8 @@ local function place(pos, facedir, length)
 
 	core.swap_node(p, {name = types[num], param2 = facedir})
 
+	core.log("action", "[PB&J Pup] Generated " .. types[num] .. " at " .. core.pos_to_string(p) .. " with rainbow tail length " .. length)
+
 	for i = 1, length do
 
 		p.x = p.x + tailvec.x
